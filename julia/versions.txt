@@ -1,0 +1,6 @@
+julia version 1.13.2
+  [2b5f629d] DiffEqBase v7.21.4
+  [0c46a032] DifferentialEquations v8.1.1
+  [1dea7af3] OrdinaryDiffEq v7.8.1
+  [0bca4576] SciMLBase v3.58.0
+c60bda1

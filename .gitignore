@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Unlicensed trial data and authors' repo: never commit
+data/
+RobustAdaptiveTherapy/data/
+robust-adaptive-therapy/
+*.jld2
