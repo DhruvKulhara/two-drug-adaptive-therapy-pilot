@@ -1,0 +1,14 @@
+seed=20261009  n_PSA=37  switch_days=[np.float64(252.0), np.float64(748.0), np.float64(978.0), np.float64(1161.0)]  n_samples=320004
+ODE: LSODA, rtol=1e-10, atol=1e-13 (piecewise between treatment switches)
+
+At their MAP sample (chain 3, iter 49408):
+  their stored log-posterior = 38.720295
+  my Python log-posterior    = -35.219753
+  difference (mine - theirs) = -73.940048
+
+At 300 random saved samples:
+  mean difference     = -9.823746
+  median |diff|       = 3.207170
+  max |diff|          = 412.746357
+  within 1 log unit   = 25.0%
+  corr(mine, theirs)  = 0.1052
