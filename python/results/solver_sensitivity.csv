@@ -1,0 +1,11 @@
+setting,log_likelihood,n_at_day_748_over_n0_(model_mean_scale)
+"piecewise, LSODA, rtol 1e-10",-31.5431,2.2606
+"piecewise, LSODA, rtol 1e-6",-31.6895,2.2617
+"piecewise, LSODA, rtol 1e-3",-77.0260,2.5591
+"one solve, Radau, rtol 1e-6",-31.4902,2.2602
+"one solve, LSODA, rtol 1e-6",-31.7476,2.2621
+"one solve, RK45, rtol 1e-6",-50.5728,2.3944
+"one solve, Radau, rtol 1e-3",25.2704,1.6870
+"one solve, LSODA, rtol 1e-3",11.0623,1.8762
+"one solve, RK45, rtol 1e-3",-6.4616,2.0548
+implied by stored value (stored log-posterior - Python log-prior),42.3969,nan

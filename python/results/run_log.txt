@@ -1,0 +1,96 @@
+Python 3.13.6  NumPy 2.3.2  SciPy 1.18.1  Matplotlib 3.11.2  seed 20261009
+saved fit: 320004 samples = 4 chains x 80001 iterations; patient 99: 37 PSA values, switch days [252.0, 748.0, 978.0, 1161.0]
+best sample: chain 3, iter 49408, stored log-posterior 38.720295
+data audit: {"rows_in_file": 58, "rows_with_psa": 37, "rows_blank_psa": 21, "psa_on_treatment": 18, "psa_off_treatment": 19, "first_psa_raw": 40.8, "smallest_psa_raw": 0.1, "n_at_smallest": 3, "last_visit_day": 1324.0, "last_visit_treatment_flag": 1, "last_psa_normalised": 1.079656862745098, "switch_days": [252.0, 748.0, 978.0, 1161.0], "note": "Treatment flag: 1 = ADT on, 0 = off, as read from the Treatment column."}
+  rS      2.5%=0.03034 median=0.03714 97.5%=0.04574 best=0.03665 rhat=1.0025
+  cR      2.5%=0.4371 median=0.5 97.5%=0.5971 best=0.4355 rhat=1.0028
+  dT_hat  2.5%=0.2977 median=0.3533 97.5%=0.4589 best=0.2856 rhat=1.0026
+  dD      2.5%=1.56 median=1.874 97.5%=1.994 best=1.996 rhat=1.0015
+  n0      2.5%=0.1014 median=0.1278 97.5%=0.2094 best=0.1073 rhat=1.0033
+  fR      2.5%=0.001019 median=0.00154 97.5%=0.00521 best=0.001072 rhat=1.0050
+  p0      2.5%=0.8871 median=1.059 97.5%=1.241 best=1.035 rhat=1.0000
+  sigma   2.5%=0.08847 median=0.1141 97.5%=0.1528 best=0.1 rhat=1.0026
+  tau     2.5%=31.22 median=54.12 97.5%=90.54 best=39.43 rhat=1.0031
+stored log-posterior: min 14.64, median 33.11, max 38.72
+  cR: 95% interval ends 43.7060% / 40.2893% of the prior range from the lower / upper bound
+  dT_hat: 95% interval ends 29.7703% / 54.1052% of the prior range from the lower / upper bound
+  dD: 95% interval ends 77.9876% / 0.2976% of the prior range from the lower / upper bound
+  n0: 95% interval ends 0.1517% / 87.8496% of the prior range from the lower / upper bound
+  fR: 95% interval ends 0.0037% / 99.1563% of the prior range from the lower / upper bound
+  p0: 95% interval ends 44.3540% / 37.9571% of the prior range from the lower / upper bound
+  sigma: 95% interval ends 8.7553% / 84.8097% of the prior range from the lower / upper bound
+  piecewise, LSODA, rtol 1e-10                                   loglik   -31.5431
+  piecewise, LSODA, rtol 1e-6                                    loglik   -31.6895
+  piecewise, LSODA, rtol 1e-3                                    loglik   -77.0260
+  one solve, Radau, rtol 1e-6                                    loglik   -31.4902
+  one solve, LSODA, rtol 1e-6                                    loglik   -31.7476
+  one solve, RK45, rtol 1e-6                                     loglik   -50.5728
+  one solve, Radau, rtol 1e-3                                    loglik    25.2704
+  one solve, LSODA, rtol 1e-3                                    loglik    11.0623
+  one solve, RK45, rtol 1e-3                                     loglik    -6.4616
+  implied by stored value (stored log-posterior - Python log-prior) loglik    42.3969
+log-prior at best sample -3.6766; log-likelihood implied by stored value 42.3969
+sum of squared residuals at best sample: tight 2.243, loose 1.554
+{
+  "seed": 20261009,
+  "n_random": 300,
+  "stored_min_median_max": [
+    24.800464989751625,
+    32.834869905152246,
+    36.82307841450286
+  ],
+  "best_sample": {
+    "chain": 3,
+    "iter": 49408,
+    "stored": 38.720295016991,
+    "python": -35.21975322180455,
+    "log_prior": -3.676649168314923
+  },
+  "tight": {
+    "n_compared": 300,
+    "n_failed": 0,
+    "median_diff": -3.2071704139426487,
+    "mean_diff": -9.823745839911304,
+    "max_abs_diff": 412.74635664299524,
+    "within_1": 0.25,
+    "within_0.1": 0.043333333333333335,
+    "frac_below_stored": 0.88,
+    "pearson": 0.10518640597805906,
+    "spearman": 0.3421500238891543,
+    "recomputed_min_median_max": [
+      -381.94824821365336,
+      28.98826698239477,
+      35.73401759395008
+    ],
+    "n_below_minus60": 3
+  },
+  "loose": {
+    "n_compared": 296,
+    "n_failed": 4,
+    "median_diff": -12.671724437386308,
+    "mean_diff": -33.56650343726075,
+    "max_abs_diff": 650.9735821994623,
+    "within_1": 0.10135135135135136,
+    "within_0.1": 0.02364864864864865,
+    "frac_below_stored": 0.9628378378378378,
+    "pearson": -0.08109663560298766,
+    "spearman": -0.028354085981204622,
+    "recomputed_min_median_max": [
+      -617.9819058085313,
+      19.9973766240956,
+      35.91742535819665
+    ],
+    "n_below_minus60": 27
+  },
+  "index_shift_median_abs_diff": {
+    "-3": 3.4435900981733774,
+    "-2": 3.3708913805706935,
+    "-1": 3.1787190167294135,
+    "0": 3.2071704139426487,
+    "1": 3.36227664967395,
+    "2": 3.3052929554943304,
+    "3": 3.5629468896489076
+  }
+}
+timing: 2.4 ms per tight log-posterior evaluation (this machine, 100 evaluations)
+done

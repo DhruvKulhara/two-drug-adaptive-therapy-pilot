@@ -1,0 +1,20 @@
+{
+  "rows_in_file": 58,
+  "rows_with_psa": 37,
+  "rows_blank_psa": 21,
+  "psa_on_treatment": 18,
+  "psa_off_treatment": 19,
+  "first_psa_raw": 40.8,
+  "smallest_psa_raw": 0.1,
+  "n_at_smallest": 3,
+  "last_visit_day": 1324.0,
+  "last_visit_treatment_flag": 1,
+  "last_psa_normalised": 1.079656862745098,
+  "switch_days": [
+    252.0,
+    748.0,
+    978.0,
+    1161.0
+  ],
+  "note": "Treatment flag: 1 = ADT on, 0 = off, as read from the Treatment column."
+}
