@@ -32,6 +32,9 @@ def load_patient(path):
         recorded in ambiguities.md.
     """
     rows = list(csv.DictReader(open(path)))
+    # Drop rows with a blank Day or Treatment (all-blank filler rows exist in some files),
+    # as the authors do with dropmissing on [Day, Treatment] (data.jl l. 61).
+    rows = [r for r in rows if r["Day"].strip() != "" and r["Treatment"].strip() != ""]
     day_all = np.array([float(r["Day"]) for r in rows])
     tx_all = np.array([int(float(r["Treatment"])) for r in rows])
     psa_all = np.array([float(r["PSA"]) if r["PSA"].strip() != "" else np.nan for r in rows])
