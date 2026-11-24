@@ -1,0 +1,26 @@
+patient 3: mine 160004 draws (second half of 4 chains), theirs 320004 draws (all saved); seed 20261125
+
+TIER 2: 95% intervals (2.5 / 50 / 97.5)
+  rS      mine 0.01804 / 0.03239 / 0.05046   theirs 0.01752 / 0.03299 / 0.05226   overlap
+  cR      mine 0.007872 / 0.1886 / 0.6065   theirs 0.009212 / 0.2108 / 0.6648   overlap
+  dT_hat  mine 0.03419 / 0.4459 / 0.7257   theirs 0.03466 / 0.4724 / 0.7449   overlap
+  dD      mine 0.324 / 0.7911 / 1.707   theirs 0.3016 / 0.7487 / 1.749   overlap
+  n0      mine 0.2032 / 0.6445 / 0.975   theirs 0.1982 / 0.6365 / 0.9776   overlap
+  fR      mine 0.01421 / 0.2971 / 0.4902   theirs 0.01316 / 0.2931 / 0.4916   overlap
+  p0      mine 0.3809 / 0.8074 / 1.28   theirs 0.3837 / 0.8318 / 1.315   overlap
+  sigma   mine 0.1735 / 0.2203 / 0.2898   theirs 0.1702 / 0.2208 / 0.2979   overlap
+  tau     mine 14.58 / 35.21 / 64.37   theirs 14.5 / 35.88 / 68.3   overlap
+  completely separated parameters: none
+
+TIER 1: trajectory agreement (pointwise 95% band of the mean trajectory), 1000 draws each
+  (a) their draws, tight solver: my median inside their band at 34/34 days; their median inside my band at 34/34 days -> both directions hold
+  (b) their draws, loose RK45 solver (0 solver failures dropped): my median inside their band at 34/34 days; their median inside my band at 34/34 days -> both directions hold
+
+TIER 3 (diagnostic, not pass/fail)
+  my fit: classic R-hat rS 1.000, cR 1.003, dT_hat 1.004, dD 1.005, n0 1.000, fR 1.002, p0 1.001, sigma 1.001, tau 1.001
+  my fit: split R-hat   rS 1.000, cR 1.005, dT_hat 1.011, dD 1.012, n0 1.005, fR 1.004, p0 1.003, sigma 1.003, tau 1.001
+  my fit: ESS           rS 3036, cR 2129, dT_hat 490, dD 422, n0 2374, fR 1304, p0 1808, sigma 2904, tau 2719
+  wall-clock for the fit: 311.2 s (4 chains x 80001 iterations)
+  posterior-predictive coverage: 94.1% of the 34 observed PSA values lie inside my 95% predictive interval (should be near 95%)
+
+done

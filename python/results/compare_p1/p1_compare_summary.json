@@ -1,0 +1,20 @@
+{
+  "patient": 1,
+  "seed": 20261125,
+  "n_draws": 1000,
+  "tier2_disjoint": [
+    "p0"
+  ],
+  "tier1_tight_mine_in_theirs_theirs_in_mine_ok": [
+    80,
+    80,
+    false
+  ],
+  "tier1_loose_mine_in_theirs_theirs_in_mine_ok": [
+    80,
+    80,
+    false
+  ],
+  "loose_solver_failures": 0,
+  "predictive_coverage": 0.9146341463414634
+}
